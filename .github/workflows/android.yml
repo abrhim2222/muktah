@@ -24,10 +24,10 @@ jobs:
       - name: Verify APK signature and package
         run: |
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose app/build/outputs/apk/debug/app-debug.apk
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging app/build/outputs/apk/debug/app-debug.apk | head -n 8
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging app/build/outputs/apk/debug/app-debug.apk
           mkdir -p artifact
-          cp app/build/outputs/apk/debug/app-debug.apk artifact/Mukhtar-Reception-Voice-V3.apk
+          cp app/build/outputs/apk/debug/app-debug.apk artifact/Mukhtar-Reception-Routing-V4.apk
       - uses: actions/upload-artifact@v4
         with:
           name: Mukhtar-Reception-Demo
-          path: artifact/Mukhtar-Reception-Voice-V3.apk
+          path: artifact/Mukhtar-Reception-Routing-V4.apk
