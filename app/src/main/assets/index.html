@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f1f7f6"><title>المختار | الاستقبال الذكي</title><link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#173b3c;--muted:#587473;--green:#087c70;--line:#dbe9e6;--white:#fff;--bg:#f1f7f6;--red:#a82626}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100dvh}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;min-height:48px}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #68b9a9;outline-offset:2px}.shell{max-width:680px;margin:auto;padding:18px 18px calc(28px + env(safe-area-inset-bottom));min-height:100dvh;display:flex;flex-direction:column}.header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.brand{display:flex;gap:10px;align-items:center}.logo{width:46px;height:46px;border-radius:15px;background:var(--green);color:white;display:grid;place-items:center;font-size:27px;font-weight:bold}.brand strong{display:block;font-size:18px}.brand small{color:var(--muted);font-size:12px}.urgent{border:1px solid #ebc9c9;background:#fff2f0;color:var(--red);border-radius:12px;padding:8px 13px;font-weight:bold}.panel{background:white;border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 12px 38px #1a55550b;margin-bottom:14px}.welcome{text-align:center;padding:25px 20px}.hero{margin:0 auto 18px;width:106px;height:106px;border-radius:50%;background:#e3f6f0;display:grid;place-items:center;color:var(--green);box-shadow:0 0 0 13px #f1faf6}.hero svg{width:49px;height:49px}h1{font-size:26px;line-height:1.5;margin:12px 0}p{line-height:1.9;color:var(--muted);font-size:15px}.primary{background:var(--green);color:white;border-radius:14px;padding:14px 20px;font-weight:bold;width:100%}.secondary{background:#eaf5f2;color:#155d55;border-radius:12px;padding:10px 16px;font-weight:bold}.plain{background:transparent;color:var(--muted);padding:8px 12px}.consent{display:flex;align-items:flex-start;gap:10px;text-align:right;font-size:13px;line-height:1.8;margin:21px 0}.consent input{width:21px;height:21px;flex-shrink:0;accent-color:var(--green)}.note{font-size:12px;border-radius:12px;background:#f3f8f7;padding:12px;line-height:1.8;color:var(--muted)}.progress{background:#cfe2de;height:7px;overflow:hidden;border-radius:10px;margin:10px 0 18px}.bar{background:var(--green);height:100%;transition:width .2s}.stephead{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}.avatar{width:40px;height:40px;background:#e5f5ef;border-radius:14px;display:grid;place-items:center;color:var(--green);font-size:22px}.question{display:flex;gap:11px;align-items:flex-start;margin:15px 0}.question h2{font-size:22px;line-height:1.6;margin:0}.voice{display:flex;flex-direction:column;align-items:center;gap:9px;margin:20px 0}.mic{width:83px;height:83px;border-radius:50%;background:var(--green);color:white;box-shadow:0 0 0 9px #dcf1eb;display:grid;place-items:center}.mic svg{width:32px;height:32px}.mic.listening{background:#b1443b;box-shadow:0 0 0 9px #f6e2dc}.voice small{color:var(--muted)}textarea,input[type=text],select{width:100%;border:1px solid #cbdedb;border-radius:13px;padding:13px;color:var(--ink);background:#fff;min-height:50px}textarea{resize:vertical;min-height:92px;line-height:1.7}.options{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.option{background:#f0f7f5;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 16px;flex:1}.option.selected{border-color:var(--green);background:#dff1eb;color:#075d55;font-weight:bold}.actions{display:flex;gap:8px;margin-top:17px;align-items:center}.actions .primary{flex:1}.status{font-size:13px;color:#8c4130;min-height:24px;line-height:1.6;margin:8px 0}.foot{text-align:center;margin-top:auto;padding-top:12px;color:var(--muted);font-size:12px;line-height:1.7}.record{border-top:1px solid var(--line);margin-top:16px}.entry{display:flex;gap:12px;justify-content:space-between;border-bottom:1px solid var(--line);padding:11px 0;line-height:1.6;font-size:14px}.entry span{color:var(--muted);flex:0 0 38%}.entry b{overflow-wrap:anywhere;text-align:left;font-weight:500}.warning{border:1px solid #eccd9f;background:#fff8e9;color:#77501a;border-radius:13px;padding:12px;line-height:1.8;font-size:14px}.alert{background:#fff0ee;border-color:#e5bcba;color:var(--red);text-align:center}.alert h1{color:var(--red)}label.field{display:block;font-size:13px;font-weight:bold;margin:12px 0 6px}.hidden{display:none!important}.sub{font-size:13px;margin:0}.smallbutton{font-size:13px;min-height:40px}.tag{padding:5px 9px;background:#eaf5f2;border-radius:999px;color:#14665c;font-size:12px} @media(min-width:600px){.shell{padding-top:32px}.panel{padding:30px}}
+.route{margin:18px 0;padding:17px;border:1px solid #a9d7cd;border-radius:17px;background:#e9f7f2}.route h2{font-size:23px;margin:8px 0;color:#08685d}.route p{margin:5px 0 10px;font-size:14px}.route-cap{font-size:12px;font-weight:bold;color:#236a60}@media(max-width:440px){.actions{flex-wrap:wrap}.actions .primary{min-width:140px}}.mic:disabled{opacity:1}</style></head>
+<body><main class="shell">
+<header class="header"><div class="brand"><div class="logo" aria-hidden="true">+</div><div><strong>مستشفى المختار</strong><small>الاستقبال الذكي</small></div></div><button class="urgent" id="urgent">مساعدة فورية</button></header>
+<section id="view" aria-live="polite"></section>
+<div id="notice" class="status" role="status"></div>
+<footer class="foot">نسخة تجريبية — للاختبار ببيانات وهمية فقط<br>التوجيه الطبي يعتمد بواسطة الطاقم المختص.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const micIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg>';
+
+// Routing is a local, illustrative rules engine, not a diagnostic or triage model.
+const departments=[
+ {id:'ortho',name:'العظام',label:'العظام والمفاصل',pattern:/ركب|ركبه|ركبة|مفصل|مفاصل|ظهر|عظم|كتف|كاحل|رسغ|عضل|وجع الرجل|وجع اليد/,question:'أين موضع الألم تحديداً؟ وهل يرتبط بالحركة أو إصابة سابقة؟'},
+ {id:'ent',name:'الأنف والأذن والحنجرة',label:'الأذن والأنف والحلق',pattern:/اذن|اذان|سمع|طنين|انف|جيوب انفيه|حنجر|حلق|لوز|بحة|بحه/,question:'هل المشكلة في الأذن أم الأنف أم الحلق؟ صفها ومتى بدأت.'},
+ {id:'eye',name:'العيون',label:'العين والنظر',pattern:/عين|عيون|نظر|رؤيه|راي|بصر|جفن/,question:'هل المشكلة في عين واحدة أم الاثنتين؟ وهل بدأت فجأة أم تدريجياً؟'},
+ {id:'skin',name:'الجلدية',label:'الجلد والشعر',pattern:/جلد|طفح|حكه|حكة|حب الشباب|اكزيما|بثور|بقع جلديه|تساقط الشعر/,question:'أين تظهر المشكلة الجلدية؟ وهل تغيرت أو انتشرت مؤخراً؟'},
+ {id:'uro',name:'المسالك البولية',label:'البول والمسالك البولية',pattern:/بول|تبول|مثانه|حصوه|حصوات|بروستات/,question:'ما المشكلة المتعلقة بالتبول؟ وهل ظهرت بشكل مفاجئ؟'},
+ {id:'gyn',name:'النساء والولادة',label:'الحمل والنساء والولادة',pattern:/حامل|حمل|ولاده|دوره شهريه|الدوره|حيض|رحم|مبيض|نسائي/,question:'هل الزيارة متابعة حمل أو مشكلة متعلقة بالدورة أو سبب آخر؟'},
+ {id:'dental',name:'الأسنان',label:'الأسنان واللثة',pattern:/اسنان|سن مكسور|ضرس|اضراس|لثه|وجع السن/,question:'ما موضع مشكلة الأسنان أو اللثة؟ وهل يوجد تورم أو إصابة؟'},
+ {id:'internal',name:'الباطنية',label:'المعدة والبطن والأمراض الباطنية',pattern:/معده|بطن|قولون|حموضه|انتفاخ|امساك|اسهال|غثيان|ارتجاع|سكري|سكر الدم|ضغط الدم|حراره|حمى|سعال|كحه|كحة|زكام|تعب|ارهاق/,question:'أين تشعر بالمشكلة؟ وما الأعراض الأخرى المصاحبة لها؟'},
+ {id:'neuro',name:'المخ والأعصاب',label:'الأعصاب والصداع المتكرر',pattern:/صداع|شقيقه|تنميل|وخز|رجفه|رعشه|اعصاب/,question:'هل هذه المشكلة متكررة أم جديدة؟ وهل حدث تغير مفاجئ في الكلام أو الحركة؟'},
+ {id:'surgery',name:'الجراحة العامة',label:'المتابعة الجراحية',pattern:/متابعه جراح|متابعه عمليه|فتق|جرح عمليه|تغيير ضماد/,question:'هل هي متابعة بعد عملية أو تحويل جراحي؟ اذكر السبب دون تفاصيل شخصية.'},
+ {id:'cardio',name:'القلب',label:'متابعة القلب المعروفة',pattern:/متابعه القلب|موعد القلب|متابعه قلب|عياده القلب|طبيب القلب/,question:'هل الموعد لمتابعة حالة قلبية معروفة؟ وهل توجد أي أعراض جديدة؟'},
+ {id:'peds',name:'الأطفال',label:'متابعة الأطفال',pattern:/عياده الاطفال|متابعه طفل|تطعيم|لقاح الطفل|متابعه رضيع/,question:'هل الزيارة لمتابعة نمو الطفل أو موعد سابق أو سبب آخر؟'}
+];
+function norm(v){return normalize(v).replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ـ/g,'').replace(/\s+/g,' ');}
+function matches(v){const t=norm(v);return departments.filter(c=>c.pattern.test(t));}
+function childAge(v){const t=norm(v).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c));const m=t.match(/^(?:عمري\s+)?([0-9]{1,3})(?:\s*(سنه|سنوات|عام|اعوام|شهر|شهور|اشهر|يوم|ايام))?$/);if(!m)return null;const n=Number(m[1]);if(/يوم|ايام/.test(m[2]||''))return n<90?null:n<4380;if(/شهر|شهور|اشهر/.test(m[2]||''))return n<3?null:n<144;if(n===0||n>120)return null;return n<12;}
+function routeCandidates(a){return matches(a.reason||'');}
+const categoryOpts=departments.map(c=>c.label).concat(['أكثر من مشكلة أو غير متأكد']);
+function pickedCategory(a){
+ const c=routeCandidates(a);
+ if(c.length===1&&a.confirmCategory==='نعم')return c[0];
+ if(c.length===0 || (c.length===1&&a.confirmCategory==='لا')){
+  return departments.find(d=>d.label===a.category)||null;
+ }
+ return null;
+}
+function recommendation(a,interrupted=false){
+ if(interrupted||a.urgent!=='لا'||a.redflags!=='لا'||a.safetyFollow!=='لا'||!['خفيفة','متوسطة','لا توجد أعراض'].includes(a.severity))return null;
+ if(['reason','duration','clarify','mixedDetail','extra'].some(k=>emergencyText(a[k]||'')))return null;const c=pickedCategory(a);if(!c)return null;
+ const age=childAge(a.age||'');if(age===null)return null;
+ if(age===true && c.id==='internal'){return departments.find(d=>d.id==='peds');} if(age===true&&c.id!=='peds')return null;
+ if(age===false && c.id==='peds')return null; if(c.id==='gyn'&&/حمل|حامل/.test(norm(a.reason||''))&&a.severity!=='لا توجد أعراض')return null;
+ return c;
+}
+const yesNo=['نعم','لا','غير متأكد'];
+const questions=[
+ {id:'urgent',label:'حاجة لمساعدة فورية',q:'السلام عليكم، أهلاً بك في مستشفى المختار. هل تحتاج إلى مساعدة طبية فورية الآن؟',opts:yesNo},
+ {id:'redflags',label:'إشارات تستدعي التقييم العاجل',q:'هل يوجد الآن ألم شديد أو ألم بالصدر، صعوبة في التنفس، نزيف شديد، إغماء، تشنجات، ضعف مفاجئ أو إصابة خطيرة؟',opts:yesNo},
+ {id:'reason',label:'سبب الزيارة',q:'ما سبب زيارتك اليوم؟ أخبرني بما تعاني منه بكلامك.',hint:'مثال: عندي وجع في الركبة منذ أسبوعين'},
+ {id:'severity',label:'شدة الأعراض',q:'كيف تصف شدة الأعراض الآن؟',opts:['خفيفة','متوسطة','شديدة','لا توجد أعراض','غير متأكد']},
+ {id:'duration',label:'مدة الأعراض',q:'منذ متى بدأت المشكلة؟',hint:'مثال: منذ أسبوع، أو زيارة متابعة'},
+ {id:'age',label:'العمر',q:'كم عمرك؟ اذكر العمر بالسنوات أو الأشهر للأطفال.',hint:'مثال: 35 سنة أو 6 أشهر'},
+ {id:'confirmCategory',label:'تأكيد فهم الشكوى',q:a=>'هل تقصد أن المشكلة الأساسية تتعلق بـ '+routeCandidates(a)[0].label+'؟',opts:yesNo,when:a=>routeCandidates(a).length===1},
+ {id:'category',label:'المجال الصحي',q:'أي من هذه المجالات يصف سبب زيارتك بشكل أفضل؟',opts:categoryOpts,when:a=>routeCandidates(a).length===0||(routeCandidates(a).length===1&&a.confirmCategory!=='نعم')},
+ {id:'clarify',label:'تفاصيل حسب الشكوى',q:a=>pickedCategory(a)?.question||'هل تستطيع توضيح أكثر جزء يزعجك؟',hint:'صف التفاصيل، أو اكتب لا أعرف',when:a=>!!pickedCategory(a)},
+ {id:'mixedDetail',label:'تفاصيل شكوى متعددة',q:'ذكرت أكثر من مشكلة. أيها يزعجك أكثر الآن؟ اذكر التفاصيل كي يراجعها الطاقم الطبي.',hint:'اذكر المشكلة الأساسية والأعراض الأخرى',when:a=>routeCandidates(a).length>1},
+ {id:'safetyFollow',label:'تقييم إضافي',q:'هل بدأت المشكلة فجأة بشكل مقلق، أو تزداد بسرعة، أو يوجد أي عرض جديد يجعلك تحتاج مساعدة مباشرة؟',opts:yesNo},
+ {id:'name',label:'الاسم الكامل',q:'شكراً لك. ما اسمك الكامل؟',hint:'الاسم الكامل'},
+ {id:'sex',label:'الجنس',q:'ما الجنس؟',opts:['ذكر','أنثى','أفضل عدم الإجابة']},
+ {id:'phone',label:'الهاتف',q:'ما رقم هاتفك؟',hint:'رقم الهاتف أو غير متاح'},
+ {id:'previous',label:'زيارة سابقة',q:'هل سبق لك زيارة مستشفى المختار؟',opts:yesNo},
+ {id:'file',label:'رقم الملف الطبي',q:'هل تتذكر رقم ملفك الطبي السابق؟',hint:'رقم الملف أو لا أعرف',when:a=>a.previous==='نعم'},
+ {id:'address',label:'العنوان',q:'في أي منطقة تسكن؟',hint:'المنطقة أو أفضل عدم الإجابة'},
+ {id:'meds',label:'الأدوية الحالية',q:'هل تستخدم أدوية حالياً؟ اذكر أسماءها ومدة استخدامها إن كنت تعرف.',hint:'الأدوية والمدة أو لا يوجد أو لا أعرف'},
+ {id:'chronic',label:'الأمراض المزمنة',q:'هل لديك أمراض مزمنة أو حالات صحية سابقة؟',hint:'اذكرها أو لا يوجد أو لا أعرف'},
+ {id:'allergy',label:'الحساسية',q:'هل لديك حساسية من أدوية أو مواد أخرى؟',hint:'اذكرها أو لا يوجد أو لا أعرف'},
+ {id:'surgery',label:'العمليات السابقة',q:'هل أجريت عمليات جراحية من قبل؟',hint:'اذكرها أو لا يوجد أو لا أعرف'},
+ {id:'tests',label:'فحوصات وتقارير',q:'هل لديك فحوصات أو تقارير سابقة تخص هذه الزيارة؟',hint:'اذكرها أو لا يوجد'},
+ {id:'appointment',label:'موعد أو عيادة سابقة',q:'هل لديك موعد أو تحويل لعيادة معينة؟ اذكر اسمها إن وجد.',hint:'اسم العيادة أو لا يوجد'},
+ {id:'extra',label:'معلومات إضافية',q:'هل توجد أي معلومات أخرى تريد إخبار الطبيب بها؟',hint:'معلومات إضافية أو لا يوجد'}
+];
+function questionText(q){return typeof q.q==='function'?q.q(answers):q.q;}
+let answers={}, index=0, stage='welcome', voiceAllowed=false, autoSpeak=true, recognition=null, listening=false, generation=0, startedAt=null, emergencyReason='', autoConversation=false, readBack=false, voicePhase='answer', speechPending=null, speechWatchdog=null;
+const current=()=>questions[index];
+const native=()=>window.MukhtarNative;
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function voiceStatus(t){if($('voiceLabel'))$('voiceLabel').textContent=t;if($('speakerStatus'))$('speakerStatus').textContent=t;}
+function stopAudio(){
+ generation++; if(speechWatchdog){clearTimeout(speechWatchdog);speechWatchdog=null;}speechPending=null;
+ if(recognition){const old=recognition;recognition=null;try{old.abort()}catch{}}
+ setVoiceState(false);if(native()){native().stopSpeak();native().stopListen();}
+ if(window.speechSynthesis)window.speechSynthesis.cancel();
+}
+function finishSpeech(token,error=''){
+ if(!speechPending||String(token)!==String(speechPending.token)||Number(token)!==generation)return;
+ const after=speechPending.after;speechPending=null;clearTimeout(speechWatchdog);speechWatchdog=null;
+ if(error){notice(error);voiceStatus('تعذر تشغيل الصوت — اضغط الميكروفون أو استخدم الكتابة');return;}
+ voiceStatus('انتهى الكلام');if(after)after();
+}
+window.nativeSpeechDone=token=>finishSpeech(token);
+window.nativeSpeechError=(token,msg)=>finishSpeech(token,msg||'تعذر تشغيل الصوت العربي.');
+function say(t,after=null,force=false){
+ if(!autoSpeak&&!force)return;
+ stopAudio();const token=generation;speechPending={token,after};voiceStatus('المساعد يتحدث الآن…');
+ speechWatchdog=setTimeout(()=>{if(speechPending&&speechPending.token===token){stopAudio();notice('لم يكتمل تشغيل الصوت. أعد السؤال أو تحقق من إعدادات الصوت العربي.');}},45000);
+ if(native()){try{native().speak(t,String(token));}catch{finishSpeech(token,'تعذر تشغيل قارئ الصوت.');}return;}
+ const synth=window.speechSynthesis;
+ if(!synth||!window.SpeechSynthesisUtterance){finishSpeech(token,'المتصفح لا يدعم نطق النص. جرّب تطبيق Android أو متصفحاً يدعم الصوت العربي.');return;}
+ try{
+ const voices=synth.getVoices();const arabic=voices.filter(v=>/^ar(?:-|_|$)/i.test(v.lang));const chosen=arabic.find(v=>/ar-YE/i.test(v.lang))||arabic.find(v=>/ar-SA/i.test(v.lang))||arabic[0];
+ if(voices.length&&!chosen){finishSpeech(token,'لا يوجد صوت عربي مثبت في هذا المتصفح. فعّل صوت العربية من إعدادات تحويل النص إلى كلام.');return;}
+ const u=new window.SpeechSynthesisUtterance(t);u.lang=chosen?chosen.lang:'ar-SA';if(chosen)u.voice=chosen;u.rate=0.9;u.pitch=1;u.volume=1;
+ u.onend=()=>finishSpeech(token);u.onerror=()=>finishSpeech(token,'تعذر نطق العربية. افحص إعدادات الصوت ومستوى صوت الهاتف.');synth.speak(u);
+ }catch{finishSpeech(token,'تعذر تشغيل الصوت العربي.');}
+}
+function askCurrent(auto=true,force=false){if(stage!=='question')return;voicePhase='answer';const q=questionText(current());say(q,auto&&autoConversation&&voiceAllowed?()=>listen('answer'):null,force);}
+function notice(t){$('notice').textContent=t||'';}
+window.nativeNotice=notice;
+function activeQuestions(){return questions.filter(q=>!q.when||q.when(answers));}
+function normalize(v){return String(v).trim().replace(/[\u064b-\u065f\u0670]/g,'').replace(/[أإآ]/g,'ا');}
+function emergencyText(v){const n=norm(v);return /ضيق تنفس|صعوبه.{0,12}تنفس|لا استطيع التنفس|ما اقدر اتنفس|ما اقدر اتنفس|اختناق|نزيف|ينزف بغزاره|فقدان الوعي|فاقد الوعي|اغماء|اغمي|غيبوبه|الم.{0,15}صدر|وجع.{0,15}صدر|ضغط.{0,15}صدر|تشنج|جلطه|شلل|ضعف مفاج|فقد.{0,10}النظر|لا استطيع التبول|احتباس البول|حادث خطير|كسر مفتوح|تسمم|افكار انتحار/.test(n);}
+function renderWelcome(){stage='welcome';$('view').innerHTML='<section class="panel welcome"><div class="hero">'+micIcon+'</div><span class="tag">استقبال صوتي تفاعلي</span><h1>أهلاً وسهلاً بك</h1><p>سأستمع لشكواك، وأطرح أسئلة تناسبها، ثم أقترح العيادة على موظف الفرز الطبي.</p><label class="consent"><input type="checkbox" id="demoAgree">أفهم أنها نسخة اختبار، وسأستخدم بيانات وهمية فقط.</label><label class="consent"><input type="checkbox" id="voiceAgree">أوافق على استخدام خدمة التعرف الصوتي في الهاتف أو المتصفح، التي قد تعالج الصوت لدى مزود الخدمة. يمكن الاستمرار بالكتابة دون ذلك.</label><label class="consent"><input type="checkbox" id="continuous" checked>محادثة صوتية تلقائية: يفتح الميكروفون بعد انتهاء كل سؤال (عند الموافقة على التعرف الصوتي أعلاه).</label><label class="consent"><input type="checkbox" id="readBack">أوافق على إعادة قراءة إجاباتي بصوت مسموع. لا تستخدم هذا الخيار في مكان لا يحفظ خصوصيتك.</label><div class="actions"><button class="secondary" id="testSound">جرّب الصوت العربي</button><button class="primary" id="start" disabled>ابدأ المحادثة</button></div><p class="sub" id="speakerStatus" role="status">شغّل الصوت وارفع مستوى الوسائط.</p><div class="record"><label class="field" for="sample">تجربة سريعة ببيانات وهمية جاهزة</label><select id="sample"><option value="ortho">ألم ركبة متكرر</option><option value="skin">حكة جلدية</option><option value="mixed">ألم ركبة مع حكة جلدية</option><option value="urgent">ألم بالصدر — طلب المساعدة</option></select><button class="secondary" id="trySample" disabled style="width:100%;margin-top:10px">جرّب النتيجة</button></div></section><div class="note">إذا كنت تحتاج إلى مساعدة عاجلة، توجه إلى أقرب موظف طبي الآن. زر المساعدة لا يستدعي الطاقم آلياً.</div>';
+$('demoAgree').onchange=()=>{$('start').disabled=!$('demoAgree').checked;$('trySample').disabled=!$('demoAgree').checked};$('trySample').onclick=()=>runSample($('sample').value);$('testSound').onclick=()=>say('السلام عليكم. أهلاً وسهلاً بك في مستشفى المختار. أنا مساعد الاستقبال الصوتي. كيف يمكنني مساعدتك؟',null,true);$('start').onclick=()=>{voiceAllowed=$('voiceAgree').checked;autoConversation=voiceAllowed&&$('continuous').checked;readBack=voiceAllowed&&$('readBack').checked;autoSpeak=true;startedAt=new Date().toISOString();index=0;answers={};renderQuestion(true);};}
+function runSample(id){if(!$('demoAgree').checked)return;stopAudio();startedAt=new Date().toISOString();voiceAllowed=false;autoConversation=false;readBack=false;answers={urgent:'لا',redflags:'لا',age:'35 سنة',severity:'خفيفة',duration:'أسبوعين',safetyFollow:'لا',name:'مريض تجريبي',sex:'ذكر',phone:'غير متاح',previous:'لا',address:'تجربة',meds:'لا يوجد',chronic:'لا يوجد',allergy:'لا أعرف',surgery:'لا يوجد',tests:'لا يوجد',appointment:'لا يوجد',extra:'لا يوجد'};emergencyReason='';
+if(id==='urgent'){answers.reason='ألم في الصدر';answers.redflags='نعم';showEmergency('حالة وهمية لاختبار طلب المساعدة الفورية.');return;}
+if(id==='ortho'){answers.reason='ألم متكرر في الركبة';answers.confirmCategory='نعم';answers.clarify='الركبة اليمنى مع الحركة';}
+else if(id==='skin'){answers.reason='حكة في الجلد';answers.confirmCategory='نعم';answers.clarify='حكة متكررة على اليد';}
+else if(id==='mixed'){answers.reason='ألم في الركبة وحكة في الجلد';}
+else{return;}
+renderSummary();}
+function renderQuestion(speak=false){stage='question';let q=current(),list=activeQuestions(),pos=list.indexOf(q)+1;
+$('view').innerHTML='<section class="panel"><div class="stephead"><span>السؤال '+pos+' من '+list.length+'</span><button id="sound" class="plain smallbutton">'+(autoSpeak?'الصوت مفعّل':'الصوت متوقف')+'</button></div><div class="progress"><div class="bar" style="width:'+Math.round(pos/list.length*100)+'%"></div></div><div class="question"><div class="avatar" aria-hidden="true">✚</div><h2>'+safe(questionText(q))+'</h2></div><div class="actions"><button class="secondary smallbutton" id="repeat">استمع إلى السؤال</button>'+(voiceAllowed?'<button class="secondary smallbutton" id="mode">'+(autoConversation?'إيقاف التلقائي':'تفعيل التلقائي')+'</button>':'')+'</div>'+(voiceAllowed?'<div class="voice"><button id="mic" class="mic" aria-label="تسجيل الإجابة">'+micIcon+'</button><small id="voiceLabel" role="status">اضغط وتحدث</small></div>':'<p class="sub">يمكنك كتابة الإجابة.</p><p id="speakerStatus" class="sub" role="status"></p>')+(q.opts?'<div class="options">'+q.opts.map(o=>'<button type="button" class="option" data-value="'+safe(o)+'">'+safe(o)+'</button>').join('')+'</div>':'')+'<label class="field" for="answer">إجابتك — راجعها قبل المتابعة</label><textarea id="answer" maxlength="1000" placeholder="'+safe(q.hint||'اختر أو اكتب إجابتك')+'">'+safe(answers[q.id]||'')+'</textarea><div class="actions"><button id="back" class="secondary" '+(index===0?'disabled':'')+'>السابق</button><button id="next" class="primary">تأكيد ومتابعة</button></div></section>';
+$('answer').oninput=()=>{stopAudio();voicePhase='answer';selectOption();};document.querySelectorAll('.option').forEach(b=>b.onclick=()=>{stopAudio();voicePhase='answer';$('answer').value=b.dataset.value;selectOption();});selectOption();
+$('next').onclick=next;$('back').onclick=back;$('repeat').onclick=()=>askCurrent(true,true);$('sound').onclick=()=>{autoSpeak=!autoSpeak;if(!autoSpeak){autoConversation=false;stopAudio();} $('sound').textContent=autoSpeak?'الصوت مفعّل':'الصوت متوقف';if($('mode'))$('mode').textContent=autoConversation?'إيقاف التلقائي':'تفعيل التلقائي';};
+if($('mode'))$('mode').onclick=()=>{autoConversation=!autoConversation;if(autoConversation){autoSpeak=true;$('sound').textContent='الصوت مفعّل';askCurrent();}else stopAudio();$('mode').textContent=autoConversation?'إيقاف التلقائي':'تفعيل التلقائي';};
+if($('mic'))$('mic').onclick=()=>listen(voicePhase);if(speak)askCurrent();}
+function selectOption(){document.querySelectorAll('.option').forEach(b=>b.classList.toggle('selected',b.dataset.value===$('answer').value));}
+function parseOption(answer,q){let n=normalize(answer);let found=q.opts.find(x=>normalize(x)===n);if(found)return found;if(q.opts.includes('نعم')&&q.opts.includes('لا')){if(/^(ايوه|ايوا|اجل|نعم)$/.test(n)) return 'نعم';if(/^(لا|كلا)$/.test(n))return 'لا';}return answer;}
+function setVoiceState(on){listening=on;if($('mic')){$('mic').classList.toggle('listening',on);$('mic').disabled=on;}if($('voiceLabel'))$('voiceLabel').textContent=on?(voicePhase==='confirm'?'استمع لتأكيدك…':'جاري الاستماع لإجابتك…'):(voicePhase==='confirm'?'اضغط وقل تأكيد أو إعادة':'اضغط وتحدث');}
+function listen(kind='answer'){
+ if(stage!=='question'||!voiceAllowed||listening)return;
+ stopAudio();voicePhase=kind;notice('');setVoiceState(true);const token=generation;
+ if(native()){try{native().listen(String(token));}catch{window.nativeVoiceError(String(token),'تعذر تشغيل التعرف الصوتي.');}return;}
+ const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!R){window.nativeVoiceError(String(token),'التعرف الصوتي غير مدعوم هنا؛ استخدم تطبيق Android أو اكتب الإجابة.');return;}
+ try{
+ const rec=new R();recognition=rec;rec.lang='ar-YE';rec.interimResults=false;rec.continuous=false;
+ rec.onresult=e=>{if(token===generation&&stage==='question')window.nativeVoiceResult(String(token),e.results[0][0].transcript);};
+ rec.onerror=e=>{if(token===generation)window.nativeVoiceError(String(token),e.error==='not-allowed'?'لم يسمح المتصفح بالميكروفون. اضغط زر الميكروفون وامنح الإذن، أو استخدم الكتابة.':'لم يتم التعرف على الكلام. اضغط الميكروفون مجدداً أو اكتب الإجابة.');};
+ rec.onend=()=>{if(token===generation&&listening)window.nativeVoiceError(String(token),'انتهى الاستماع. اضغط الميكروفون للمحاولة مرة أخرى.');};rec.start();
+ }catch{window.nativeVoiceError(String(token),'تعذر تشغيل الميكروفون تلقائياً. اضغط زر الميكروفون أو اكتب الإجابة.');}
+}
+function confirmCommand(t){const n=norm(t).replace(/[،.!؟]/g,'').trim();if(/^(تاكيد|اكد|اكد الاجابه|صحيح|صحيحه|نعم)$/.test(n))return 'yes';if(/^(اعاده|اعد|غير صحيح|لا|خطا|كرر)$/.test(n))return 'retry';return null;}
+window.nativeVoiceResult=(token,t)=>{
+ if(Number(token)!==generation||stage!=='question'||!listening)return;
+ const kind=voicePhase;stopAudio();
+ if(kind==='confirm'){
+  const cmd=confirmCommand(t); if(cmd==='yes'){next();return;}
+  if(cmd==='retry'){$('answer').value='';selectOption();askCurrent();return;}
+  voicePhase='confirm';notice('قل تأكيد أو إعادة، أو اضغط تأكيد ومتابعة.');voiceStatus('اضغط الميكروفون لتأكيد الإجابة');return;
+ }
+ const q=current();const value=q.opts?parseOption(t,q):String(t).trim();$('answer').value=value;selectOption();
+ // Do not treat recognition as clinical confirmation. An alarming transcript interrupts safely.
+ if((['reason','extra','duration','clarify','mixedDetail'].includes(q.id)&&emergencyText(value))||(['urgent','redflags','safetyFollow'].includes(q.id)&&['نعم','غير متأكد'].includes(value))||(q.id==='severity'&&['شديدة','غير متأكد'].includes(value))){answers[q.id]=value;showEmergency('تم التعرف على إجابة قد تستدعي مساعدة فورية.');return;}
+ if(!value||value.length>1000||(q.opts&&!q.opts.includes(value))){voicePhase='answer';notice('لم نتعرف على إجابة واضحة من الخيارات. أعد الإجابة أو اختر من الشاشة.');return;}
+ if(autoConversation&&autoSpeak){
+  voicePhase='confirm';notice('راجع النص. قل تأكيد أو إعادة.');
+  const prompt=readBack?'فهمت أنك قلت: '+value+'. إذا كانت الإجابة صحيحة، قل تأكيد. أو قل إعادة.':'تم التقاط الإجابة. راجع النص، ثم قل تأكيد، أو قل إعادة.';
+  say(prompt,()=>listen('confirm'));
+ }else{voicePhase='answer';notice('راجع النص ثم اضغط تأكيد ومتابعة.');}
+};
+window.nativeVoiceError=(token,msg)=>{if(Number(token)!==generation||stage!=='question')return;stopAudio();notice(msg);};
+function next(){let q=current(),a=$('answer').value.trim();if(!a){notice('اكتب الإجابة أو اختر خياراً، ويمكنك كتابة لا أعرف.');return;}if(a.length>1000){notice('اختصر الإجابة إلى 1000 حرف.');return;}if(q.opts){a=parseOption(a,q);if(!q.opts.includes(a)){notice('اختر أحد الخيارات الظاهرة.');return;}}
+// Edits invalidate earlier derived answers and the subsequent interview.
+if(answers[q.id]!==undefined&&answers[q.id]!==a){ for(const later of questions.slice(index+1))delete answers[later.id]; }
+answers[q.id]=a;stopAudio();notice('');
+if((['urgent','redflags','safetyFollow'].includes(q.id)&&a!=='لا')||(q.id==='severity'&&['شديدة','غير متأكد'].includes(a))||(['reason','extra','duration','clarify','mixedDetail'].includes(q.id)&&emergencyText(a))){showEmergency('تحتاج الإجابة إلى تقييم طبي مباشر.');return;}
+if(q.id==='previous'&&a!=='نعم')delete answers.file;
+do{index++;}while(index<questions.length&&questions[index].when&&!questions[index].when(answers));
+if(index>=questions.length)renderSummary();else renderQuestion(true);}
+function back(){stopAudio();notice('');do{index--;}while(index>0&&questions[index].when&&!questions[index].when(answers));renderQuestion();}
+function showEmergency(reason){stopAudio();stage='emergency';emergencyReason=reason;notice('');$('view').innerHTML='<section class="panel alert"><div style="font-size:46px">⚠</div><h1>اطلب مساعدة الطاقم الآن</h1><p>'+safe(reason)+'</p><p>توجّه فوراً إلى أقرب ممرض أو موظف طبي في المستشفى. لا تنتظر استكمال الأسئلة.</p><div class="warning">لم يتم إرسال تنبيه آلي؛ يجب طلب المساعدة مباشرة.</div><div class="actions"><button class="secondary" id="review">عرض المعلومات المتوفرة</button></div><button class="plain" id="reset">بدء جلسة جديدة ومسح البيانات</button></section>';say('يرجى طلب مساعدة الطاقم الطبي الآن. لا تنتظر استكمال الأسئلة.');$('review').onclick=renderSummary;$('reset').onclick=reset;}
+function renderSummary(){stopAudio();stage='summary';notice('');const suggested=recommendation(answers,!!emergencyReason);const list=questions.filter(q=>answers[q.id]&&(!q.when||q.when(answers)));const summary=list.map(q=>'<div class="entry"><span>'+safe(q.label)+'</span><b>'+safe(answers[q.id])+'</b></div>').join('');$('view').innerHTML='<section class="panel"><span class="tag">بانتظار مراجعة الطاقم الطبي</span><h1>شكراً لك، وحمداً لله على سلامتك</h1><p>هذا الملخص يتضمن الشكوى والتفاصيل ذات الصلة لمراجعتها قبل التوجيه.</p>'+(emergencyReason?'<div class="warning">⚠ طلب مساعدة فورية — لا تؤخر تقييم الحالة.</div>':'<div class="warning">لا تؤكد المحادثة عدم وجود حالة طارئة. القرار للطاقم الطبي بعد التقييم.</div>')+(suggested?'<div class="route"><div class="route-cap">اقتراح آلي أولي — غير معتمد</div><h2>عيادة '+safe(suggested.name)+'</h2><p>اقتراح مرتبط بمجال الشكوى والعمر المصرح به. يرجى مراجعة موظف الفرز الطبي لاعتماد الوجهة أو تغييرها.</p><button id="readSuggestion" class="secondary smallbutton">استمع للاقتراح</button></div>':(!emergencyReason?'<div class="route"><div class="route-cap">تحتاج فرزاً مباشراً</div><h2>لم يتم تحديد عيادة تلقائياً</h2><p>المعلومات غير كافية أو الشكوى متعددة المجالات؛ اعرضها على الطاقم الطبي.</p></div>':''))+'<div class="record">'+(summary||'<p>لا توجد بيانات مسجلة.</p>')+'</div><label class="field" for="department">العيادة بعد قرار الموظف الطبي (اختياري)</label><select id="department"><option value="">غير محددة — تحتاج تقييم</option>'+['الطوارئ',...departments.map(d=>d.name),'عيادة أخرى'].map(x=>'<option>'+x+'</option>').join('')+'</select><p class="sub">هذه القائمة توضيحية، وليست قائمة فعلية معتمدة لعيادات المستشفى.</p><button id="direction" class="secondary smallbutton">قراءة توجيه الموظف (تجربة)</button><p id="directions" class="sub" role="status"></p><div class="actions"><button id="export" class="primary">حفظ ملخص تجريبي</button><button id="reset" class="secondary">جلسة جديدة</button></div>'+(!emergencyReason?'<button id="edit" class="plain">تعديل الإجابات</button>':'')+'</section>';if(suggested){$('readSuggestion').onclick=()=>say('العيادة المقترحة مبدئياً هي عيادة '+suggested.name+'. يرجى مراجعة موظف الفرز الطبي لاعتماد التوجيه.');}
+$('direction').disabled=!!emergencyReason;$('direction').onclick=()=>{let d=$('department').value;if(!d){notice('يلزم اختيار العيادة من موظف الفرز أولاً.');return;}if(!confirm('هل اخترت هذه العيادة بناء على قرار الموظف الطبي في هذه التجربة؟'))return;const t='مرحباً بك في مستشفى المختار. وفق توجيه الموظف الطبي، يرجى التوجه إلى '+d+'. نتمنى لك السلامة.';$('directions').textContent=t;say(t);};$('department').onchange=()=>$('directions').textContent='';$('export').onclick=exportData;$('reset').onclick=reset;if($('edit'))$('edit').onclick=()=>{stopAudio();index=0;renderQuestion();};if(!emergencyReason)say(suggested?'شكراً لك، وحمداً لله على سلامتك. العيادة المقترحة مبدئياً هي عيادة '+suggested.name+'. يرجى مراجعة موظف الفرز الطبي لاعتماد التوجيه.':'شكراً لك وحمداً لله على سلامتك. يرجى مراجعة موظف الفرز الطبي لتحديد العيادة المناسبة.');}
+function exportData(){if(!confirm('هذا الملف غير مشفر. استخدم بيانات وهمية فقط. هل تريد حفظه؟'))return;let result=JSON.stringify({demo:true,startedAt,emergency:!!emergencyReason,answers,suggestedDepartment:recommendation(answers,!!emergencyReason)?.name||null,staffSelectedDepartment:emergencyReason?null:($('department').value||null),status:'pending_clinical_review'},null,2);if(native()){native().exportRecord(result);return;}const url=URL.createObjectURL(new Blob([result],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='mukhtar-intake.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice('تم طلب تنزيل الملف من المتصفح.');}
+function reset(){if(!confirm('هل تريد مسح الجلسة الحالية؟'))return;stopAudio();answers={};startedAt=null;emergencyReason='';voiceAllowed=false;autoConversation=false;readBack=false;voicePhase='answer';index=0;notice('');renderWelcome();}
+$('urgent').onclick=()=>showEmergency('تم طلب مساعدة فورية من واجهة التطبيق.');
+renderWelcome();
+if(typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudio();if(stage==='question')notice('المحادثة متوقفة. اضغط استمع للسؤال للاستئناف.');}});
+if(location.protocol==='https:'&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
